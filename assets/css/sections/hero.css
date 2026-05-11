@@ -1,0 +1,22 @@
+.hero {
+    padding-top: 3rem;
+}
+
+.hero-text {
+    max-width: 720px;
+    margin: 0 0 1.5rem;
+    font-size: 1.08rem;
+}
+
+.hero-actions,
+.contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.cta-note {
+    display: block;
+    margin-top: 0.9rem;
+    color: var(--color-text-soft);
+}

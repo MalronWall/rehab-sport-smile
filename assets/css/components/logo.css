@@ -1,0 +1,24 @@
+.logo {
+    display: inline-flex;
+    flex-direction: column;
+    line-height: 1;
+    color: var(--color-text);
+}
+
+.logo:hover,
+.logo:focus-visible {
+    color: var(--color-text);
+}
+
+.logo-mark {
+    font-family: 'Caveat', cursive;
+    font-size: 1.8rem;
+    color: var(--color-primary);
+}
+
+.logo-text {
+    font-size: 0.98rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}

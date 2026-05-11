@@ -1,0 +1,29 @@
+.steps-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.step-card {
+    position: relative;
+    overflow: hidden;
+    padding: 1.5rem;
+}
+
+.step-media {
+    min-height: 180px;
+    margin-bottom: 1.25rem;
+}
+
+.step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 54px;
+    height: 54px;
+    margin-bottom: 1rem;
+    padding: 0 0.8rem;
+    border-radius: 999px;
+    background: rgba(124, 92, 59, 0.12);
+    color: var(--color-primary);
+    font-weight: 800;
+    letter-spacing: 0.05em;
+}

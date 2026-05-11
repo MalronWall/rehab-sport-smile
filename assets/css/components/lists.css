@@ -1,0 +1,31 @@
+.hero-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+    padding: 0;
+    margin: 1.5rem 0 0;
+    list-style: none;
+}
+
+.hero-highlights li {
+    padding: 0.75rem 1rem;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+    color: var(--color-text-soft);
+    font-size: 0.95rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.benefits-list,
+.simple-list,
+.check-list {
+    margin: 0;
+    padding-left: 1.1rem;
+}
+
+.benefits-list li + li,
+.simple-list li + li,
+.check-list li + li {
+    margin-top: 0.6rem;
+}

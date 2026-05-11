@@ -1,0 +1,12 @@
+.section {
+    padding: 5.5rem 0;
+}
+
+.section-alt {
+    background: var(--color-surface-alt);
+}
+
+.section-text-block {
+    max-width: 860px;
+    margin-top: 2rem;
+}

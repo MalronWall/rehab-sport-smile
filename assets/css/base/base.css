@@ -1,0 +1,70 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    font-family: 'Inter', Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--color-text);
+    background: var(--color-bg);
+}
+
+:focus-visible {
+    outline: 3px solid rgba(124, 92, 59, 0.25);
+    outline-offset: 3px;
+}
+
+::selection {
+    background: rgba(124, 92, 59, 0.18);
+}
+
+.eyebrow,
+.section-label {
+    margin: 0 0 0.75rem;
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-primary) !important;
+}
+
+.handwritten {
+    margin: 0 0 1rem;
+    font-family: 'Caveat', cursive;
+    font-size: clamp(2rem, 3vw, 2.6rem);
+    line-height: 1;
+    color: var(--color-primary) !important;
+}
+
+.section h2,
+.hero h1 {
+    margin: 0 0 1rem;
+    letter-spacing: -0.03em;
+    line-height: 1.08;
+}
+
+.hero h1 {
+    font-size: clamp(2.7rem, 5vw, 4.9rem);
+    max-width: 11ch;
+}
+
+.section h2 {
+    font-size: clamp(2rem, 3.5vw, 3.2rem);
+}
+
+.section-intro,
+.hero-text,
+.section-text-block p,
+.about-content p,
+.method-text p,
+.goal-card p,
+.quote-card p,
+.step-card p,
+.contact-card p,
+.pricing-card p,
+.method-card p {
+    color: var(--color-text-soft);
+}

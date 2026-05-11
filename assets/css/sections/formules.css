@@ -1,0 +1,38 @@
+.pricing-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+}
+
+.pricing-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.pricing-card .button {
+    margin-top: auto;
+}
+
+.pricing-tag {
+    display: inline-flex;
+    width: fit-content;
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    background: rgba(124, 92, 59, 0.12);
+    color: var(--color-primary);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.pricing-price {
+    margin: -0.25rem 0 0;
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--color-text);
+}
+
+.pricing-card-featured {
+    transform: translateY(-8px);
+    border-color: rgba(124, 92, 59, 0.45);
+    box-shadow: var(--shadow-md);
+}

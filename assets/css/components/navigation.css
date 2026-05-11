@@ -1,0 +1,71 @@
+.main-nav {
+    position: absolute;
+    top: calc(100% + 0.75rem);
+    right: 0;
+    z-index: 1100;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.35rem;
+    min-width: 240px;
+    padding: 0.75rem;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+}
+
+.main-nav.is-open {
+    display: flex;
+}
+
+.main-nav a {
+    display: block;
+    padding: 0.8rem 0.9rem;
+    border-radius: 10px;
+    color: var(--color-text);
+    font-size: 0.95rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible {
+    background: rgba(127, 78, 232, 0.08);
+    color: var(--color-primary);
+}
+
+.main-nav a::after {
+    display: none;
+}
+
+.nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 0.7rem 1.15rem;
+    border: 1px solid var(--color-primary);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--color-primary);
+    font-size: 0.95rem;
+    font-weight: 700;
+    line-height: 1;
+    white-space: nowrap;
+    transition: background-color var(--transition), color var(--transition), border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+
+.nav-toggle:hover,
+.nav-toggle:focus-visible {
+    background: rgba(127, 78, 232, 0.08);
+    color: var(--color-primary-hover);
+    border-color: var(--color-primary-hover);
+    transform: translateY(-1px);
+}
+
+.nav-toggle[aria-expanded="true"] {
+    background: var(--color-primary);
+    color: #ffffff;
+    border-color: var(--color-primary);
+}

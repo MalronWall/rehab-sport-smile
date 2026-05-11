@@ -1,0 +1,32 @@
+@import url('./base/fonts.css');
+@import url('./base/variables.css');
+@import url('./base/reset.css');
+@import url('./base/base.css');
+
+@import url('./layout/container.css');
+@import url('./layout/sections.css');
+@import url('./layout/header.css');
+@import url('./layout/footer.css');
+@import url('./layout/grid.css');
+
+@import url('./components/buttons.css');
+@import url('./components/logo.css');
+@import url('./components/navigation.css');
+@import url('./components/media.css');
+@import url('./components/cards.css');
+@import url('./components/lists.css');
+@import url('./components/scroll-top.css');
+
+@import url('./sections/hero.css');
+@import url('./sections/objectifs.css');
+@import url('./sections/temoignages.css');
+@import url('./sections/methode.css');
+@import url('./sections/etapes.css');
+@import url('./sections/formules.css');
+@import url('./sections/apropos.css');
+@import url('./sections/contact.css');
+
+@import url('./responsive/tablet.css');
+@import url('./responsive/mobile-nav.css');
+@import url('./responsive/mobile.css');
+@import url('./responsive/reduced-motion.css');

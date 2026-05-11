@@ -1,0 +1,30 @@
+@media (max-width: 1080px) {
+    .quote-grid,
+    .goals-grid,
+    .method-grid,
+    .steps-grid,
+    .pricing-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero-grid,
+    .about-grid,
+    .contact-grid,
+    .benefits-panel,
+    .method-explanation {
+        grid-template-columns: 1fr;
+    }
+
+    .media-hero-large,
+    .media-hero-portrait,
+    .media-placeholder-large,
+    .media-placeholder-portrait {
+        min-height: 380px;
+    }
+}
+
+@media (max-width: 768px) {
+    .testimonials-masonry {
+        column-count: 1;
+    }
+}

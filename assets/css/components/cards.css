@@ -1,0 +1,54 @@
+.quote-card,
+.goal-card,
+.method-card,
+.step-card,
+.pricing-card,
+.contact-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.quote-card,
+.goal-card,
+.method-card,
+.pricing-card {
+    padding: 1.5rem;
+}
+
+.quote-card p,
+.goal-card p {
+    margin: 0;
+}
+
+.goal-card h3,
+.method-card h3,
+.pricing-card h3,
+.step-card h3 {
+    margin: 0 0 0.75rem;
+    line-height: 1.2;
+}
+
+.testimonial-item {
+    break-inside: avoid;
+    -webkit-column-break-inside: avoid;
+    page-break-inside: avoid;
+    display: inline-block;
+    width: 100%;
+    margin: 0 0 1.5rem;
+    padding: 1.5rem;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.testimonial-item strong {
+    display: block;
+    margin-bottom: 0.75rem;
+}
+
+.testimonial-item p {
+    margin: 0;
+}

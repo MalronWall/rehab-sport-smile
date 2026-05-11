@@ -1,0 +1,76 @@
+.method-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.method-card-center {
+    background: linear-gradient(180deg, #ffffff, #faf6f0);
+}
+
+.method-explanation {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+    gap: 2rem;
+    align-items: center;
+}
+
+.venn {
+    width: 100%;
+    max-width: 630px;
+    margin: 0 auto 2rem;
+}
+
+.venn svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    overflow: visible;
+}
+
+.venn-text {
+    fill: var(--color-text);
+    font-size: 10px;
+}
+
+.venn-text tspan {
+    dominant-baseline: middle;
+}
+
+.venn-text-left {
+    text-anchor: start;
+}
+
+.venn-text-left tspan:first-child {
+    font-weight: 700;
+}
+
+.venn-text-right {
+    text-anchor: start;
+}
+
+.venn-text-right tspan:first-child {
+    font-weight: 700;
+}
+
+.venn-text-center {
+    text-anchor: middle;
+    font-size: 8px;
+    font-weight: 700;
+}
+
+@media (max-width: 640px) {
+    .venn {
+        max-width: 100%;
+    }
+
+    .venn-text {
+        font-size: 10px;
+    }
+
+    .venn-text-center {
+        font-size: 9px;
+    }
+}

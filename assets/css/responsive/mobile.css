@@ -1,0 +1,40 @@
+@media (max-width: 680px) {
+    .container {
+        width: min(100% - 1.25rem, var(--container-width));
+    }
+
+    .section {
+        padding: 4rem 0;
+    }
+
+    .quote-grid,
+    .goals-grid,
+    .method-grid,
+    .steps-grid,
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-actions,
+    .contact-actions,
+    .footer-links,
+    .hero-highlights {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .button {
+        width: 100%;
+    }
+
+    .hero-highlights li {
+        border-radius: var(--radius-sm);
+    }
+
+    .scroll-top {
+        right: 1rem;
+        bottom: 1rem;
+        width: 48px;
+        height: 48px;
+    }
+}
