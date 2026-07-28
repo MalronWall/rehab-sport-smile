@@ -1,4 +1,4 @@
-export const initScrollTop = () => {
+const initScrollTop = scrollToPosition => {
   const scrollTopButton = document.querySelector('.scroll-top')
 
   if (!scrollTopButton) return
@@ -12,13 +12,7 @@ export const initScrollTop = () => {
   }
 
   scrollTopButton.addEventListener('click', () => {
-    document.documentElement.style.scrollBehavior = 'smooth'
-    document.body.style.scrollBehavior = 'smooth'
-
-    window.scrollTo({
-      top: 0,
-      behavior: 'smooth'
-    })
+    scrollToPosition(0)
   })
 
   window.addEventListener('scroll', toggleScrollTopButton, { passive: true })

@@ -1,4 +1,4 @@
-export const initNavToggle = () => {
+const initNavToggle = () => {
   const navToggle = document.querySelector('.nav-toggle')
   const mainNav = document.querySelector('.main-nav')
 

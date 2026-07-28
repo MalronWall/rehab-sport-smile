@@ -47,8 +47,8 @@ body {
 }
 
 .hero h1 {
-    font-size: clamp(2.7rem, 5vw, 4.9rem);
-    max-width: 11ch;
+    font-size: clamp(2rem, 4vw, 3.8rem);
+    max-width: 13ch;
 }
 
 .section h2 {

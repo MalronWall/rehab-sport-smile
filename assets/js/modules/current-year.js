@@ -1,4 +1,4 @@
-export const initCurrentYear = () => {
+const initCurrentYear = () => {
   const yearElement = document.getElementById('year')
 
   if (!yearElement) return

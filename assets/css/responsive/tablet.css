@@ -17,8 +17,8 @@
 
     .media-hero-large,
     .media-hero-portrait,
-    .media-placeholder-large,
-    .media-placeholder-portrait {
+    .media-image-large,
+    .media-image-portrait {
         min-height: 380px;
     }
 

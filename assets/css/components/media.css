@@ -2,11 +2,12 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    aspect-ratio: 1;
     min-height: 260px;
     padding: 2rem;
-    background: url('../../img/hero.png') center/cover no-repeat;
-    border: 1px dashed var(--color-border);
-    border-radius: var(--radius-lg);
+    background: url('../../img/logo-rehab-sport-smile.svg') center/88% no-repeat;
+    border: 1px solid var(--color-border);
+    border-radius: 50%;
     box-shadow: var(--shadow-sm);
 }
 
@@ -14,39 +15,29 @@
     min-height: 480px;
 }
 
-.media-placeholder {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+.media-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
     min-height: 260px;
-    padding: 2rem;
-    background:
-            linear-gradient(rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.78)),
-            url('https://previews.123rf.com/images/kchung/kchung1610/kchung161001354/64508202-test-written-by-hand-hand-writing-on-transparent-board-photo.jpg') center/cover no-repeat;
-    border: 1px dashed var(--color-border);
+    object-fit: contain;
+    object-position: center;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
     border-radius: var(--radius-lg);
     box-shadow: var(--shadow-sm);
 }
 
-.media-placeholder span {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 120px;
-    min-height: 56px;
-    padding: 0.75rem 1.2rem;
-    background: rgba(124, 92, 59, 0.12);
-    border: 1px solid rgba(124, 92, 59, 0.25);
-    border-radius: 999px;
-    color: var(--color-primary);
-    font-weight: 800;
-    letter-spacing: 0.08em;
+.step-media.media-image {
+    min-height: 0;
+    margin-bottom: 1.25rem;
 }
 
-.media-placeholder-large {
+.media-image-large {
     min-height: 480px;
 }
 
-.media-placeholder-portrait {
+.media-image-portrait {
+    aspect-ratio: 4 / 5;
     min-height: 520px;
 }
