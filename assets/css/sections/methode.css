@@ -22,55 +22,15 @@
     margin: 0 auto 2rem;
 }
 
-.venn svg {
+.venn img {
     display: block;
     width: 100%;
     height: auto;
     max-height: 400px;
-    overflow: visible;
-}
-
-.venn-text {
-    fill: var(--color-text);
-    font-size: 10px;
-}
-
-.venn-text tspan {
-    dominant-baseline: middle;
-}
-
-.venn-text-left {
-    text-anchor: start;
-}
-
-.venn-text-left tspan:first-child {
-    font-weight: 700;
-}
-
-.venn-text-right {
-    text-anchor: start;
-}
-
-.venn-text-right tspan:first-child {
-    font-weight: 700;
-}
-
-.venn-text-center {
-    text-anchor: middle;
-    font-size: 8px;
-    font-weight: 700;
 }
 
 @media (max-width: 640px) {
     .venn {
         max-width: 100%;
-    }
-
-    .venn-text {
-        font-size: 10px;
-    }
-
-    .venn-text-center {
-        font-size: 9px;
     }
 }

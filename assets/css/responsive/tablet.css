@@ -21,6 +21,10 @@
     .media-placeholder-portrait {
         min-height: 380px;
     }
+
+    .quote-card-center {
+        grid-column: auto;
+    }
 }
 
 @media (max-width: 768px) {

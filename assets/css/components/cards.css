@@ -22,6 +22,10 @@
     margin: 0;
 }
 
+.quote-card-center {
+    grid-column: 2;
+}
+
 .goal-card h3,
 .method-card h3,
 .pricing-card h3,

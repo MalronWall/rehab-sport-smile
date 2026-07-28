@@ -1,0 +1,209 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 800 620"
+    width="100%"
+    height="auto"
+    role="img"
+    aria-labelledby="svg-title svg-description"
+>
+  <title id="svg-title">Schéma de la méthode Rehab Sport Smile</title>
+
+  <desc id="svg-description">
+    Deux grandes bulles se chevauchent autour de la relation entre vous, moi et la science,
+    avec une zone centrale pour l'accompagnement construit ensemble.
+  </desc>
+
+  <defs>
+    <linearGradient
+        id="rightBubbleGradient"
+        x1="340"
+        y1="100"
+        x2="780"
+        y2="480"
+        gradientUnits="userSpaceOnUse"
+    >
+      <stop offset="0" stop-color="#784cff" />
+      <stop offset="0.5" stop-color="#6d82ed" />
+      <stop offset="1" stop-color="#50dce0" />
+    </linearGradient>
+
+    <marker
+        id="arrowHead"
+        viewBox="0 0 12 12"
+        refX="10"
+        refY="6"
+        markerWidth="12"
+        markerHeight="12"
+        orient="auto"
+        markerUnits="strokeWidth"
+    >
+      <path
+          d="M 1 1 L 10 6 L 1 11"
+          fill="none"
+          stroke="#000000"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+      />
+    </marker>
+  </defs>
+
+  <rect
+      id="background"
+      x="0"
+      y="0"
+      width="800"
+      height="620"
+      fill="#f6f1eb"
+  />
+
+  <g id="left-bubble">
+    <circle
+        cx="250"
+        cy="315"
+        r="220"
+        fill="rgba(106, 63, 224, 0.04)"
+        stroke="#203cff"
+        stroke-width="6"
+    />
+
+    <circle
+        cx="250"
+        cy="315"
+        r="217"
+        fill="none"
+        stroke="#e00000"
+        stroke-width="3"
+    />
+  </g>
+
+  <circle
+      id="right-bubble"
+      cx="560"
+      cy="315"
+      r="220"
+      fill="rgba(106, 63, 224, 0.04)"
+      stroke="url(#rightBubbleGradient)"
+      stroke-width="10"
+  />
+
+  <g
+      id="central-red-shape"
+      fill="rgba(224, 0, 0, 0.08)"
+      stroke="#e00000"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+  >
+    <path
+        d="
+          M 426 131
+          C 469 124 488 183 486 252
+          C 484 330 457 425 408 480
+          C 384 506 351 505 329 481
+          C 300 449 295 391 306 333
+          C 320 259 355 176 401 142
+          C 410 135 419 132 426 131
+          Z
+        "
+        stroke-width="9"
+    />
+
+    <path
+        d="
+          M 421 139
+          C 383 159 344 230 326 302
+          C 309 368 311 416 322 450
+        "
+        fill="none"
+        stroke-width="4"
+    />
+  </g>
+
+  <path
+      id="top-arrow"
+      d="
+        M 399 249
+        C 427 221 442 181 443 139
+        C 444 100 442 70 442 45
+      "
+      fill="none"
+      stroke="#000000"
+      stroke-width="7"
+      stroke-linecap="round"
+      marker-end="url(#arrowHead)"
+  />
+
+  <path
+      id="bottom-arrow"
+      d="
+        M 418 532
+        C 438 497 441 449 431 411
+        C 426 389 417 372 408 357
+      "
+      fill="none"
+      stroke="#000000"
+      stroke-width="7"
+      stroke-linecap="round"
+      marker-end="url(#arrowHead)"
+  />
+
+  <g
+      id="texts"
+      fill="#000000"
+      font-family="Arial, Helvetica, sans-serif"
+  >
+    <text
+        id="top-arrow-text"
+        x="442"
+        y="24"
+        font-size="24"
+        font-weight="700"
+        text-anchor="middle"
+        dominant-baseline="middle"
+    >
+      LA SCIENCE
+    </text>
+
+    <text
+        id="bottom-arrow-text"
+        x="418"
+        y="592"
+        font-size="20"
+        font-weight="700"
+        text-anchor="middle"
+    >
+      <tspan x="418" dy="-8">Mon accompagnement</tspan>
+      <tspan x="418" dy="24">repose sur VOUS, la SCIENCE et MOI</tspan>
+    </text>
+
+    <text
+        id="left-bubble-text"
+        x="205"
+        y="250"
+        font-size="22"
+        text-anchor="middle"
+    >
+      <tspan x="205" dy="-22" font-weight="700">VOUS</tspan>
+      <tspan x="205" dy="34">Votre expérience</tspan>
+      <tspan x="205" dy="28">Votre vécu</tspan>
+      <tspan x="205" dy="28">Votre histoire</tspan>
+      <tspan x="205" dy="28">Vos attentes</tspan>
+      <tspan x="205" dy="28">Vos besoins</tspan>
+    </text>
+
+    <text
+        id="right-bubble-text"
+        x="610"
+        y="250"
+        font-size="22"
+        text-anchor="middle"
+    >
+      <tspan x="610" dy="-22" font-weight="700">MOI</tspan>
+      <tspan x="610" dy="34">Mon écoute</tspan>
+      <tspan x="610" dy="28">Mon empathie</tspan>
+      <tspan x="610" dy="28">Mes expériences</tspan>
+      <tspan x="610" dy="28">Mes connaissances</tspan>
+      <tspan x="610" dy="28">Mon expertise</tspan>
+    </text>
+  </g>
+</svg>

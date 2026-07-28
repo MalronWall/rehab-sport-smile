@@ -9,3 +9,13 @@
     border-radius: var(--radius-lg);
     box-shadow: var(--shadow-sm);
 }
+
+.benefits-image {
+    width: 100%;
+    min-height: 320px;
+    max-height: 520px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
