@@ -7,6 +7,16 @@
     align-items: center;
 }
 
+.hero-grid > *,
+.about-grid > *,
+.contact-grid > *,
+.goals-grid > *,
+.steps-grid > *,
+.pricing-grid > * {
+    min-width: 0;
+    max-width: 100%;
+}
+
 .quote-grid,
 .goals-grid,
 .steps-grid,

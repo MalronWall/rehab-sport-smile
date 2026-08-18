@@ -18,12 +18,14 @@
 @import url('./components/scroll-top.css');
 
 @import url('./sections/hero.css');
+@import url('./sections/douleurs.css');
 @import url('./sections/objectifs.css');
 @import url('./sections/temoignages.css');
 @import url('./sections/methode.css');
 @import url('./sections/etapes.css');
 @import url('./sections/formules.css');
 @import url('./sections/apropos.css');
+@import url('./sections/faq.css');
 @import url('./sections/contact.css');
 
 @import url('./responsive/tablet.css');

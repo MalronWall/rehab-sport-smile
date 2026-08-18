@@ -62,7 +62,8 @@ const initSmoothScroll = () => {
 
       event.preventDefault()
 
-      const headerOffset = targetId === 'top' ? 0 : (header?.offsetHeight ?? 0)
+      const viewportTop = window.visualViewport?.offsetTop ?? 0
+      const headerOffset = targetId === 'top' ? 0 : (header?.offsetHeight ?? 0) + viewportTop
       const targetY = target.getBoundingClientRect().top + window.scrollY - headerOffset
 
       scrollToPosition(targetY, () => {

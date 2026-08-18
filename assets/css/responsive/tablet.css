@@ -1,10 +1,35 @@
 @media (max-width: 1080px) {
-    .quote-grid,
     .goals-grid,
     .method-grid,
     .steps-grid,
     .pricing-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .quote-grid {
+        grid-template-columns: none;
+        grid-auto-flow: column;
+        grid-auto-columns: minmax(280px, 42vw);
+        overflow-x: auto;
+        overscroll-behavior-inline: contain;
+        scroll-behavior: smooth;
+        scroll-snap-type: inline mandatory;
+        scrollbar-width: thin;
+        padding: 0.2rem 0 1rem;
+    }
+
+    .quote-card {
+        scroll-snap-align: center;
+    }
+
+    .quote-card-clone {
+        display: block;
+    }
+
+    .quote-grid-jumping,
+    .quote-grid-animating {
+        scroll-behavior: auto;
+        scroll-snap-type: none;
     }
 
     .hero-grid,

@@ -1,0 +1,103 @@
+.faq-container {
+    max-width: 920px;
+}
+
+.faq-list {
+    display: grid;
+    gap: 1rem;
+    margin-top: 2.25rem;
+}
+
+.faq-item {
+    overflow: hidden;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.faq-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: 1.4rem 1.5rem;
+    color: var(--color-text);
+    font-size: 1.08rem;
+    font-weight: 700;
+    line-height: 1.35;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "";
+    display: block;
+    flex: 0 0 2rem;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    color: var(--color-primary);
+    background-color: var(--color-surface-alt);
+    background-image:
+        linear-gradient(currentColor, currentColor),
+        linear-gradient(currentColor, currentColor);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 12px 2px, 2px 12px;
+    transition: transform var(--transition), color var(--transition), background-color var(--transition);
+}
+
+.faq-item[open] summary::after {
+    color: var(--color-secondary);
+    background-color: var(--color-primary);
+    transform: rotate(45deg);
+}
+
+.faq-item summary:hover,
+.faq-item summary:focus-visible {
+    color: var(--color-primary);
+}
+
+.faq-item summary:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: -4px;
+}
+
+.faq-answer {
+    padding: 0 1.5rem 1.5rem;
+    color: var(--color-text-soft);
+}
+
+.faq-answer p {
+    margin: 0;
+}
+
+.faq-answer p + p,
+.faq-answer p + ul {
+    margin-top: 0.85rem;
+}
+
+.faq-answer ul {
+    margin-bottom: 0;
+    padding-left: 1.25rem;
+}
+
+.faq-answer li + li {
+    margin-top: 0.45rem;
+}
+
+@media (max-width: 680px) {
+    .faq-item summary {
+        padding: 1.15rem;
+        font-size: 1rem;
+    }
+
+    .faq-answer {
+        padding: 0 1.15rem 1.25rem;
+    }
+}

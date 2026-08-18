@@ -7,12 +7,16 @@
         padding: 4rem 0;
     }
 
-    .quote-grid,
     .goals-grid,
     .method-grid,
     .steps-grid,
     .pricing-grid {
         grid-template-columns: 1fr;
+    }
+
+    .quote-grid {
+        grid-auto-columns: minmax(260px, 82vw);
+        gap: 1rem;
     }
 
     .hero-actions,
@@ -32,9 +36,13 @@
     }
 
     .scroll-top {
-        right: 1rem;
-        bottom: 1rem;
+        right: calc(1rem + env(safe-area-inset-right, 0px));
+        bottom: calc(2rem + env(safe-area-inset-bottom, 0px) + var(--visual-viewport-bottom, 0px));
         width: 48px;
         height: 48px;
+    }
+
+    .media-hero-large {
+        min-height: 0;
     }
 }
