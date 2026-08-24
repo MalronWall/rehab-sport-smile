@@ -5,4 +5,16 @@
         animation: none !important;
         transition: none !important;
     }
+
+    /* Le sommaire conserve son mouvement court, explicitement voulu dans l'interface. */
+    .main-nav {
+        transition:
+            opacity var(--nav-motion-duration) ease,
+            transform var(--nav-motion-duration) cubic-bezier(0.2, 0.9, 0.3, 1.12),
+            visibility 0s linear var(--nav-motion-duration) !important;
+    }
+
+    .main-nav.is-open {
+        transition-delay: 0s !important;
+    }
 }

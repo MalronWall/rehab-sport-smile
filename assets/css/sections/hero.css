@@ -2,14 +2,17 @@
     padding-top: 3rem;
 }
 
+.hero-content {
+    container-type: inline-size;
+}
+
 .hero-text {
     max-width: 720px;
     margin: 0 0 1.5rem;
     font-size: 1.08rem;
 }
 
-.hero-actions,
-.contact-actions {
+.hero-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 1rem;

@@ -55,7 +55,7 @@
       Sommaire
     </button>
 
-    <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+    <nav id="main-nav" class="main-nav" aria-label="Navigation principale" inert>
       <a href="#douleurs">Vos douleurs</a>
       <a href="#objectifs">Vos objectifs</a>
       <a href="#temoignages">Témoignages</a>
@@ -65,6 +65,7 @@
       <a href="#apropos">Qui suis-je</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
+      <a class="main-nav-booking" href="#contact">Réserver</a>
     </nav>
   </div>
 </header>
@@ -82,7 +83,7 @@
         </p>
 
         <div class="hero-actions">
-          <a class="button button-primary" href="#contact-form">
+          <a class="button button-primary" href="#booking-calendar">
             Réserver ton bilan
           </a>
           <a class="button button-secondary" href="#methode">
@@ -93,16 +94,17 @@
           </a>
         </div>
 
-        <ul class="hero-highlights" aria-label="Points clés">
-          <li>Accompagnement personnalisé</li>
-          <li>Suivi adapté à ton mode de vie</li>
-          <li>Professionnelle à l’écoute</li>
+        <p class="hero-expertise">Expertises</p>
+        <ul class="hero-highlights" aria-label="Domaines d’expertise">
           <li>Mâchoire, cou et nuque</li>
           <li>Désordres temporo-mandibulaires</li>
-          <li>SADAM</li>
-          <li>Apnée du sommeil</li>
           <li>Bruxisme</li>
+          <li>Apnée du sommeil</li>
+          <li>SADAM</li>
+          <li>Professionnelle à l’écoute</li>
           <li>Méthode McKenzie</li>
+          <li>Accompagnement à distance</li>
+          <li>Suivi adapté à ton mode de vie</li>
         </ul>
       </div>
 
@@ -123,7 +125,7 @@
 
       <div class="quote-grid">
         <article class="quote-card">
-          <p>Tu as l'impression d'avoir couru un marathon tous les matins tellement tu es fatigué</p>
+          <p>Chaque matin, tu as l’impression d’avoir couru un marathon tant tu manques d’énergie</p>
         </article>
         <article class="quote-card">
           <p>Tu as peur de bouger et que ça réveille tes douleurs</p>
@@ -155,19 +157,19 @@
       </div>
 
       <div class="section-text-block pain-story">
-        <p><span aria-hidden="true">➡️</span> Tu sens que tes douleurs ou tensions prennent de plus en plus de place dans ta vie, et cela t’inquiète.</p>
+        <p>Tu sens que tes douleurs ou tensions prennent de plus en plus de place dans ta vie, et cela t’inquiète.</p>
         <p>
-          <span aria-hidden="true">⏳</span> Pourtant, tu veux vraiment que ça aille mieux. Tu as déjà vu des professionnels qualifiés
+          Pourtant, tu veux vraiment que ça aille mieux. Tu as déjà consulté plusieurs spécialistes
           qui t’ont posé un diagnostic sans t’en dire plus ni te proposer de solutions à long terme.
-          Certains t’ont proposé une gouttière en t’assurant que tes douleurs passeraient. Résultat :
+          Plusieurs t’ont proposé une gouttière en t’assurant que tes douleurs passeraient. Résultat :
           elles sont moins fortes, mais toujours bien présentes.
         </p>
         <p>
-          <span aria-hidden="true">➡️</span> Tu as cherché des réponses par toi-même et testé plusieurs solutions. Certaines n’ont rien
+          Tu as cherché des réponses par toi-même et testé plusieurs solutions. Certaines n’ont rien
           changé ; d’autres ont pu te soulager un peu, mais le problème finit toujours par revenir.
         </p>
         <p>
-          <span aria-hidden="true">⏳</span> Tu penses vraiment avoir tout essayé : médecin, stomatologue, dentiste, occlusodontiste,
+          Tu penses vraiment avoir tout essayé : médecin, stomatologue, dentiste, occlusodontiste,
           ostéopathe, gouttière, acupuncture, kinésithérapie ou exercices trouvés sur internet.
           Jusqu’à aujourd’hui, tu pensais avoir tout essayé…
         </p>
@@ -195,7 +197,7 @@
         </article>
 
         <article class="goal-card">
-          <h3>Te sentir plus détendue, relâchée</h3>
+          <h3>Ressentir plus de détente et de relâchement</h3>
           <p>
             Ne plus ressentir de stress ou d’inquiétude en bougeant, en faisant des activités
             avec tes proches ou pour toi, et retrouver de l’énergie dès le matin.
@@ -224,8 +226,10 @@
 
         <img
             class="benefits-image"
-            src="./assets/img/objectif-apaisement.png"
-            alt="Femme en t-shirt vert, les yeux fermés, respirant calmement"
+            src="./assets/img/alexia-apaisement.jpeg"
+            alt="Alexia profite d’un moment calme dehors, avec son chien à l’arrière-plan"
+            loading="lazy"
+            decoding="async"
         >
       </div>
     </div>
@@ -236,13 +240,13 @@
       <p class="section-label">Témoignages</p>
       <h2>Des personnes qui étaient dans une situation similaire</h2>
       <p class="section-intro">
-        Elles pensaient avoir tout essayé jusqu’à ce qu’elles décident de franchir le pas
-        du bilan et de l’accompagnement à distance. Voici leurs retours.
+        Ces personnes pensaient avoir tout essayé avant de franchir le pas du bilan et de
+        l’accompagnement à distance. Voici leurs retours.
       </p>
 
       <div class="testimonials-masonry">
         <article class="testimonial-item">
-          <strong>Patiente suivie à distance</strong>
+          <strong>Personne suivie à distance</strong>
           <p>
             J’avais fini par adapter toute ma vie autour de mes tensions. Le plus marquant,
             ça a été de retrouver de la confiance dans mes mouvements, sans avoir peur de mal faire.
@@ -250,10 +254,10 @@
         </article>
 
         <article class="testimonial-item">
-          <strong>Patiente accompagnée sur le haut du corps</strong>
+          <strong>Personne accompagnée sur le haut du corps</strong>
           <p>
             J’ai enfin compris ce qui influençait mes douleurs et surtout quoi faire quand ça revient.
-            Je ne me sens plus perdue face à mon corps.
+            Je me sens enfin en confiance avec mon corps.
           </p>
         </article>
 
@@ -261,7 +265,7 @@
           <strong>Suivi personnalisé</strong>
           <p>
             Le fait d’avoir un plan clair, ajusté à mon quotidien et des échanges réguliers
-            m’a vraiment aidée à reprendre une vie plus normale.
+            m’a vraiment permis de reprendre une vie plus normale.
           </p>
         </article>
 
@@ -330,8 +334,8 @@
           <ul class="check-list">
             <li>
               <strong>Comprendre :</strong> comprendre ce qui t’arrive et ce dont tu as besoin
-              pour être soulagé·e de tes douleurs ou tensions à la mâchoire, au cou et/ou à la
-              nuque, et avoir des réponses aux questions qui te trottent dans la tête.
+              pour soulager tes douleurs ou tensions à la mâchoire, au cou et/ou à la nuque,
+              et avoir des réponses aux questions qui te trottent dans la tête.
             </li>
             <li>
               <strong>Soulager :</strong> soulager tes douleurs et tensions grâce à des exercices
@@ -346,9 +350,11 @@
         </div>
 
         <img
-            class="media-image"
-            src="./assets/img/objectif-apaisement-2.jpeg"
-            alt="Femme apaisée qui respire calmement"
+            class="media-image method-lifestyle-image"
+            src="./assets/img/alexia-avec-son-chien.jpeg"
+            alt="Alexia partage un moment avec son chien dans le jardin"
+            loading="lazy"
+            decoding="async"
         >
       </div>
     </div>
@@ -500,8 +506,8 @@
           de la liberté dans leurs mouvements.
         </p>
         <p>
-          Si tu es là, c’est que tu as encore l’espoir de trouver des solutions qui te permettront
-          d’être soulagé·e de ces tensions et/ou douleurs à la mâchoire, au cou et/ou à la nuque.
+          Si tu es là, c’est que tu as encore l’espoir de trouver des solutions pour soulager
+          ces tensions et/ou douleurs à la mâchoire, au cou et/ou à la nuque.
           C’est peut-être l’espoir que tu cherchais !
         </p>
       </div>
@@ -547,7 +553,7 @@
           <summary>Est-ce qu’il faut toujours avoir l’application avec soi pour faire les exercices ?</summary>
           <div class="faq-answer">
             <p>
-              Ça dépend de chacun ! Si tu apprécies une grande diversité d’exercices, l’application
+              Tout dépend de tes préférences ! Si tu apprécies une grande diversité d’exercices, l’application
               t’aidera à retrouver les exercices et les conseils prévus. Si tu préfères conserver les
               mêmes exercices pendant plusieurs jours, il suffit généralement de consulter
               l’application une ou deux fois pour les mémoriser.
@@ -564,11 +570,11 @@
           <div class="faq-answer">
             <p>Plusieurs raisons peuvent t’amener à choisir un suivi à distance :</p>
             <ul>
-              <li>aucun professionnel formé en maxillo-facial ne se trouve près de chez toi ;</li>
+              <li>tu ne trouves pas de spécialiste en rééducation maxillo-faciale près de chez toi ;</li>
               <li>tu as déjà suivi des séances de kinésithérapie sans résultat durable ;</li>
               <li>tu n’as pas de kinésithérapeute disponible autour de chez toi ;</li>
               <li>
-                tu as consulté plusieurs professionnels qui t’ont proposé soit un diagnostic,
+                tu as consulté plusieurs spécialistes qui t’ont proposé soit un diagnostic,
                 soit des solutions, sans réunir les deux dans une prise en charge durable.
               </li>
             </ul>
@@ -579,86 +585,196 @@
   </section>
 
   <section id="contact" class="section section-alt contact-section">
-    <div class="container contact-grid">
-      <div>
+    <div class="container contact-layout">
+      <div class="contact-intro">
         <p class="section-label">Contact</p>
         <h2>Faire le premier pas</h2>
         <p class="section-intro">
-          Un premier échange au téléphone permet d’échanger sur ce qui t’arrive et de répondre
-          aux questions et aux doutes que tu as. Je propose un appel gratuit de 30 minutes pour
-          t’aider à y voir plus clair.
+          Choisis le format qui correspond le mieux à ce dont tu as besoin aujourd’hui.
         </p>
 
-        <div class="contact-actions">
-          <a class="button button-primary" href="#contact-form">
-            Réserver l’appel gratuit
-          </a>
-          <a class="button button-secondary" href="#contact-form">
-            Réserver le bilan
-          </a>
+        <div class="contact-offers" aria-label="Différences entre l’appel gratuit et le bilan">
+          <article class="contact-offer">
+            <div class="contact-offer-heading">
+              <h3>Appel gratuit</h3>
+              <p class="contact-offer-meta">30 minutes · Gratuit</p>
+            </div>
+            <p>
+              Un premier échange au téléphone permet de parler de ce qui t’arrive, de répondre
+              à tes questions et à tes doutes, et de t’aider à y voir plus clair.
+            </p>
+          </article>
+
+          <article class="contact-offer">
+            <div class="contact-offer-heading">
+              <h3>Bilan</h3>
+              <p class="contact-offer-meta">1 h à 1 h 30 · Payant</p>
+            </div>
+            <p>
+              Un rendez-vous approfondi pour échanger sur tes besoins, prendre le temps de réaliser
+              les tests nécessaires et repartir en sachant quoi faire de ton côté.
+            </p>
+          </article>
         </div>
       </div>
 
-      <form
-          id="contact-form"
-          class="contact-card contact-form"
-          action=""
-          method="POST"
-          data-contact-config="./alexia.json"
-      >
-        <input type="hidden" name="_subject" value="Nouveau message Rehab Sport Smile">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="contact-honey" aria-hidden="true">
-
-        <div class="form-fields-row">
-          <div class="form-field">
-            <label for="contact-first-name">Prénom</label>
-            <input id="contact-first-name" name="Prénom" type="text" autocomplete="given-name" required>
+      <div class="contact-grid">
+        <form
+            id="contact-form"
+            class="contact-card contact-form"
+            action=""
+            method="POST"
+            data-contact-config="./alexia.json"
+            aria-labelledby="contact-form-title"
+        >
+          <div class="contact-card-heading">
+            <p class="contact-option-label">Message</p>
+            <h3 id="contact-form-title">M’envoyer un message</h3>
+            <p>Explique-moi ta situation et indique comment tu souhaites que je te recontacte.</p>
           </div>
 
-          <div class="form-field">
-            <label for="contact-last-name">Nom</label>
-            <input id="contact-last-name" name="Nom" type="text" autocomplete="family-name" required>
-          </div>
+          <input type="hidden" name="_subject" value="Nouveau message Rehab Sport Smile">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="contact-honey" aria-hidden="true">
 
-          <div class="form-field form-field-age">
-            <label for="contact-age">Âge</label>
-            <input id="contact-age" name="Âge" type="number" inputmode="numeric" min="1" max="120" required>
-          </div>
-        </div>
-
-        <div class="form-field">
-          <label for="contact-need">De quoi aurais-tu besoin aujourd’hui ?</label>
-          <textarea id="contact-need" name="Besoin" rows="5" required></textarea>
-        </div>
-
-        <fieldset class="contact-coordinates">
-          <legend>Comment veux-tu être recontacté·e ?</legend>
-          <p class="form-help">
-            Renseigne au moins une coordonnée. Tu peux indiquer les deux pour offrir plus de possibilités de contact.
-          </p>
-
-          <div class="form-fields-row form-fields-row-contact">
+          <div class="form-fields-row">
             <div class="form-field">
-              <label for="contact-email">Adresse email</label>
-              <input id="contact-email" name="Adresse email" type="email" autocomplete="email">
+              <label for="contact-first-name">Prénom</label>
+              <input id="contact-first-name" name="Prénom" type="text" autocomplete="given-name" required>
             </div>
 
             <div class="form-field">
-              <label for="contact-phone">Numéro de téléphone</label>
-              <input id="contact-phone" name="Numéro de téléphone" type="tel" autocomplete="tel">
+              <label for="contact-last-name">Nom</label>
+              <input id="contact-last-name" name="Nom" type="text" autocomplete="family-name" required>
+            </div>
+
+            <div class="form-field form-field-age">
+              <label for="contact-age">Âge</label>
+              <input id="contact-age" name="Âge" type="number" inputmode="numeric" min="1" max="120" required>
             </div>
           </div>
-          <p id="contact-coordinate-error" class="form-error" role="alert"></p>
-        </fieldset>
 
-        <button class="button button-primary contact-submit" type="submit">
-          Envoyer ma demande
-        </button>
+          <div class="form-field form-field-message">
+            <label for="contact-need">De quoi aurais-tu besoin aujourd’hui ?</label>
+            <textarea id="contact-need" name="Besoin" rows="5" required></textarea>
+          </div>
 
-        <p class="form-status" role="status" aria-live="polite"></p>
-      </form>
+          <fieldset class="contact-coordinates">
+            <legend>Comment souhaites-tu que je te recontacte ?</legend>
+            <p class="form-help">
+              Renseigne au moins une coordonnée. Tu peux indiquer les deux pour offrir plus de possibilités de contact.
+            </p>
 
+            <div class="form-fields-row form-fields-row-contact">
+              <div class="form-field">
+                <label for="contact-email">Adresse email</label>
+                <input id="contact-email" name="Adresse email" type="email" autocomplete="email">
+              </div>
+
+              <div class="form-field">
+                <label for="contact-phone">Numéro de téléphone</label>
+                <input id="contact-phone" name="Numéro de téléphone" type="tel" autocomplete="tel">
+              </div>
+            </div>
+            <p id="contact-coordinate-error" class="form-error" role="alert"></p>
+          </fieldset>
+
+          <button class="button button-primary contact-submit" type="submit">
+            Envoyer ma demande
+          </button>
+
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <section
+            id="booking-calendar"
+            class="contact-card contact-booking"
+            aria-labelledby="booking-calendar-title"
+        >
+          <div class="contact-card-heading">
+            <p class="contact-option-label">Réservation</p>
+            <h3 id="booking-calendar-title">Choisir ton rendez-vous</h3>
+            <p>Sélectionne le format souhaité, puis le créneau qui te convient.</p>
+          </div>
+
+          <div class="booking-tabs" role="tablist" aria-label="Type de rendez-vous">
+            <button
+                id="booking-tab-appel-gratuit"
+                class="booking-tab"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                aria-controls="booking-panel-appel-gratuit"
+                data-booking-tab="appel-gratuit"
+                tabindex="0"
+            >
+              <span>Appel gratuit</span>
+              <small>30 min</small>
+            </button>
+
+            <button
+                id="booking-tab-bilan"
+                class="booking-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="booking-panel-bilan"
+                data-booking-tab="bilan"
+                tabindex="-1"
+            >
+              <span>Bilan payant</span>
+              <small>1 h à 1 h 30</small>
+            </button>
+          </div>
+
+          <div class="booking-panels">
+            <div
+                id="booking-panel-appel-gratuit"
+                class="booking-panel"
+                role="tabpanel"
+                aria-labelledby="booking-tab-appel-gratuit"
+                aria-hidden="false"
+                data-booking-panel="appel-gratuit"
+            >
+              <div
+                  id="my-cal-inline-appel-gratuit"
+                  class="cal-inline"
+                  aria-label="Calendrier de réservation de l’appel gratuit"
+              ></div>
+
+              <p class="cal-external-link">
+                L’agenda ne s’affiche pas ?
+                <a href="https://cal.com/rehabsportsmile/appel-gratuit" target="_blank" rel="noopener noreferrer">
+                  Ouvrir la réservation de l’appel gratuit
+                </a>
+              </p>
+            </div>
+
+            <div
+                id="booking-panel-bilan"
+                class="booking-panel"
+                role="tabpanel"
+                aria-labelledby="booking-tab-bilan"
+                aria-hidden="true"
+                data-booking-panel="bilan"
+                inert
+            >
+              <div
+                  id="my-cal-inline-bilan"
+                  class="cal-inline"
+                  aria-label="Calendrier de réservation du bilan"
+              ></div>
+
+              <p class="cal-external-link">
+                L’agenda ne s’affiche pas ?
+                <a href="https://cal.com/rehabsportsmile/bilan" target="_blank" rel="noopener noreferrer">
+                  Ouvrir la réservation du bilan
+                </a>
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
     </div>
   </section>
 </main>

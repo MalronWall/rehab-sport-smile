@@ -1,4 +1,62 @@
+.contact-layout {
+    display: grid;
+    gap: 2rem;
+}
+
+.contact-intro {
+    min-width: 0;
+}
+
+.contact-intro > .section-intro {
+    max-width: 820px;
+}
+
+.contact-offers {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.contact-offer {
+    display: grid;
+    align-content: start;
+    gap: 0.75rem;
+    padding: 1.25rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: linear-gradient(180deg, #ffffff, #faf8f4);
+    box-shadow: var(--shadow-sm);
+}
+
+.contact-offer-heading {
+    display: grid;
+    gap: 0.25rem;
+}
+
+.contact-offer h3,
+.contact-offer p {
+    margin: 0;
+}
+
+.contact-offer h3 {
+    font-size: clamp(1.2rem, 5vw, 1.5rem);
+    line-height: 1.2;
+}
+
+.contact-offer p {
+    color: var(--color-text-soft);
+}
+
+.contact-offer-meta {
+    color: var(--color-primary) !important;
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+}
+
 .contact-grid {
+    grid-template-columns: 1fr;
     align-items: start;
 }
 
@@ -6,9 +64,137 @@
     padding: 1.75rem;
 }
 
+.contact-card-heading {
+    display: grid;
+    gap: 0.45rem;
+}
+
+.contact-card-heading h3,
+.contact-card-heading p {
+    margin: 0;
+}
+
+.contact-card-heading h3 {
+    font-size: clamp(1.35rem, 2.4vw, 1.8rem);
+    line-height: 1.15;
+}
+
+.contact-option-label {
+    color: var(--color-primary) !important;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
 .contact-form {
     display: grid;
+    align-content: start;
     gap: 1.1rem;
+}
+
+.contact-booking {
+    display: grid;
+    min-width: 0;
+    align-content: start;
+    gap: 1.1rem;
+    overflow: hidden;
+}
+
+#contact-form,
+#booking-calendar {
+    scroll-margin-top: 6.5rem;
+}
+
+.booking-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.35rem;
+    padding: 0.35rem;
+    border: 1px solid var(--color-border);
+    border-radius: calc(var(--radius-sm) + 4px);
+    background: #faf8f4;
+}
+
+.booking-tab {
+    display: grid;
+    min-width: 0;
+    min-height: 58px;
+    place-content: center;
+    gap: 0.15rem;
+    padding: 0.55rem 0.4rem;
+    border: 0;
+    border-radius: var(--radius-sm);
+    color: var(--color-text);
+    background: transparent;
+    font: inherit;
+    font-size: clamp(0.8rem, 3.8vw, 0.95rem);
+    font-weight: 800;
+    line-height: 1.2;
+    text-align: center;
+    cursor: pointer;
+    transition: color var(--transition), background-color var(--transition), box-shadow var(--transition);
+}
+
+.booking-tab small {
+    font-size: 0.72rem;
+    font-weight: 600;
+    opacity: 0.72;
+}
+
+.booking-tab:hover:not([aria-selected="true"]) {
+    background: rgba(127, 78, 232, 0.08);
+}
+
+.booking-tab[aria-selected="true"] {
+    color: #ffffff;
+    background: var(--color-primary);
+    box-shadow: var(--shadow-sm);
+}
+
+.booking-tab:focus-visible {
+    outline-color: var(--color-primary);
+    outline-offset: 2px;
+}
+
+.booking-panels,
+.booking-panel {
+    min-width: 0;
+}
+
+.booking-panels {
+    display: grid;
+}
+
+.booking-panel {
+    display: grid;
+    grid-area: 1 / 1;
+    align-self: start;
+    gap: 1rem;
+}
+
+.booking-panel[aria-hidden="true"] {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.cal-inline {
+    width: 100%;
+    height: auto;
+    min-height: 640px;
+    overflow: clip;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    background: #ffffff;
+}
+
+.cal-external-link {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.cal-external-link a {
+    font-weight: 700;
 }
 
 .contact-honey {
@@ -26,7 +212,11 @@
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 6rem;
     gap: 1rem;
-    align-items: end;
+    align-items: stretch;
+}
+
+.form-fields-row > .form-field {
+    grid-template-rows: auto 3.5rem;
 }
 
 .form-fields-row-contact {
@@ -117,6 +307,10 @@
     color: var(--color-text-soft);
 }
 
+.form-status:empty {
+    display: none;
+}
+
 .contact-fallback {
     display: grid;
     gap: 1rem;
@@ -139,7 +333,58 @@
     background: #faf8f4;
 }
 
+@media (min-width: 480px) {
+    .contact-offer-heading {
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: baseline;
+        gap: 1rem;
+    }
+}
+
+@media (min-width: 720px) {
+    .contact-offers {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1081px) {
+    .contact-grid {
+        grid-template-columns: minmax(340px, 0.82fr) minmax(0, 1.18fr);
+        align-items: stretch;
+    }
+
+    .contact-form,
+    .contact-booking {
+        height: 100%;
+    }
+
+    .contact-form {
+        grid-template-rows: auto auto minmax(0, 1fr) auto auto;
+    }
+
+    .contact-form .form-fields-row,
+    .contact-form .form-fields-row-contact {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .form-field-message {
+        grid-template-rows: auto minmax(120px, 1fr);
+    }
+
+    .form-field-message textarea {
+        height: 100%;
+    }
+}
+
 @media (max-width: 700px) {
+    .contact-layout {
+        gap: 1.5rem;
+    }
+
+    .contact-card {
+        padding: 1.15rem;
+    }
+
     .form-fields-row,
     .form-fields-row-contact {
         grid-template-columns: 1fr;

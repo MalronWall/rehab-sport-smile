@@ -211,6 +211,160 @@ const initFaqAccordion = () => {
 
 initFaqAccordion()
 
+const initBookingCalendars = () => {
+  const booking = document.querySelector('#booking-calendar')
+
+  if (!booking) return
+
+  const tabs = [...booking.querySelectorAll('[data-booking-tab]')]
+  const panels = [...booking.querySelectorAll('[data-booking-panel]')]
+
+  if (!tabs.length || !panels.length) return
+
+  const calendars = {
+    'appel-gratuit': {
+      namespace: 'appel-gratuit',
+      selector: '#my-cal-inline-appel-gratuit',
+      calLink: 'rehabsportsmile/appel-gratuit',
+    },
+    bilan: {
+      namespace: 'bilan',
+      selector: '#my-cal-inline-bilan',
+      calLink: 'rehabsportsmile/bilan',
+    },
+  }
+  const initializedCalendars = new Set()
+
+  const bootstrapCal = (context, scriptUrl, initCommand) => {
+    const enqueue = (api, args) => api.q.push(args)
+    const document = context.document
+
+    context.Cal = context.Cal || function () {
+      const cal = context.Cal
+      const args = arguments
+
+      if (!cal.loaded) {
+        cal.ns = {}
+        cal.q = cal.q || []
+
+        const script = document.createElement('script')
+        script.src = scriptUrl
+        script.async = true
+        document.head.appendChild(script)
+        cal.loaded = true
+      }
+
+      if (args[0] === initCommand) {
+        const api = function () {
+          enqueue(api, arguments)
+        }
+        const namespace = args[1]
+
+        api.q = api.q || []
+
+        if (typeof namespace === 'string') {
+          cal.ns[namespace] = cal.ns[namespace] || api
+          enqueue(cal.ns[namespace], args)
+          enqueue(cal, ['initNamespace', namespace])
+        } else {
+          enqueue(cal, args)
+        }
+
+        return
+      }
+
+      enqueue(cal, args)
+    }
+  }
+
+  bootstrapCal(window, 'https://app.cal.com/embed/embed.js', 'init')
+
+  const Cal = window.Cal
+  Cal.config = Cal.config || {}
+  Cal.config.forwardQueryParams = true
+
+  const mountCalendar = (key) => {
+    const config = calendars[key]
+
+    if (!config || initializedCalendars.has(key) || !document.querySelector(config.selector)) return
+
+    Cal('init', config.namespace, { origin: 'https://app.cal.com' })
+    const calendarApi = Cal.ns[config.namespace]
+
+    if (typeof calendarApi !== 'function') return
+
+    initializedCalendars.add(key)
+
+    calendarApi('inline', {
+      elementOrSelector: config.selector,
+      config: {
+        layout: 'month_view',
+        useSlotsViewOnSmallScreen: 'true',
+        theme: 'light',
+      },
+      calLink: config.calLink,
+    })
+
+    calendarApi('ui', {
+      theme: 'light',
+      hideEventTypeDetails: false,
+      layout: 'month_view',
+    })
+  }
+
+  const activateCalendar = (key, { moveFocus = false } = {}) => {
+    const activeTab = tabs.find((tab) => tab.dataset.bookingTab === key)
+    const activePanel = panels.find((panel) => panel.dataset.bookingPanel === key)
+
+    if (!activeTab || !activePanel) return
+
+    tabs.forEach((tab) => {
+      const isActive = tab === activeTab
+      tab.setAttribute('aria-selected', String(isActive))
+      tab.tabIndex = isActive ? 0 : -1
+    })
+
+    panels.forEach((panel) => {
+      const isActive = panel === activePanel
+      panel.setAttribute('aria-hidden', String(!isActive))
+      panel.toggleAttribute('inert', !isActive)
+    })
+
+    if (moveFocus) activeTab.focus()
+  }
+
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => activateCalendar(tab.dataset.bookingTab))
+
+    tab.addEventListener('keydown', (event) => {
+      let nextIndex
+
+      if (event.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length
+      else if (event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length
+      else if (event.key === 'Home') nextIndex = 0
+      else if (event.key === 'End') nextIndex = tabs.length - 1
+      else return
+
+      event.preventDefault()
+      activateCalendar(tabs[nextIndex].dataset.bookingTab, { moveFocus: true })
+    })
+  })
+
+  const selectedTab = tabs.find((tab) => tab.getAttribute('aria-selected') === 'true') || tabs[0]
+  activateCalendar(selectedTab.dataset.bookingTab)
+
+  const mountAllCalendars = () => {
+    window.requestAnimationFrame(() => {
+      Object.keys(calendars).forEach(mountCalendar)
+    })
+  }
+
+  if (document.readyState === 'complete') mountAllCalendars()
+  else window.addEventListener('load', mountAllCalendars, { once: true })
+}
+
+initBookingCalendars()
+
 const escapeHtml = (value) => value
   .replaceAll('&', '&amp;')
   .replaceAll('<', '&lt;')
@@ -296,7 +450,7 @@ const initContactForm = async () => {
       `Adresse email : ${data.get('Adresse email')?.toString().trim() || 'Non renseignée'}`,
       `Numéro de téléphone : ${data.get('Numéro de téléphone')?.toString().trim() || 'Non renseigné'}`,
       '',
-      'Pourquoi avez-vous besoin d’aide aujourd’hui ?',
+      'De quoi aurais-tu besoin aujourd’hui ?',
       data.get('Besoin')?.toString().trim() || '',
     ].join('\n')
   }
@@ -311,10 +465,10 @@ const initContactForm = async () => {
 
     form.innerHTML = `
       <div class="contact-fallback">
-        <h3>Votre demande est prête à être envoyée</h3>
+        <h3>Ta demande est prête à être envoyée</h3>
         <p>
-          L’envoi direct n’a pas abouti pour le moment. Vous pouvez contacter ${escapeHtml(contactName)} par email
-          avec le lien ci-dessous. Votre message reste affiché pour que vous puissiez le copier.
+          L’envoi direct n’a pas abouti pour le moment. Tu peux contacter ${escapeHtml(contactName)} par email
+          avec le lien ci-dessous. Ton message reste affiché pour que tu puisses le copier.
         </p>
         <a class="button button-primary" href="${buildMailto(message)}">Envoyer par email</a>
         <a href="mailto:${encodeURIComponent(recipientEmail)}">${escapeHtml(recipientEmail)}</a>
@@ -349,7 +503,7 @@ const initContactForm = async () => {
       coordinateError.textContent = ''
       emailInput.setCustomValidity('')
       phoneInput.setCustomValidity('')
-      status.textContent = `Merci, votre message a bien été envoyé. ${contactName} reviendra vers vous prochainement.`
+      status.textContent = `Merci, ton message a bien été envoyé. ${contactName} te répondra prochainement.`
     } catch (error) {
       showFallback()
     } finally {

@@ -4,29 +4,42 @@ const initNavToggle = () => {
 
   if (!navToggle || !mainNav) return
 
-  navToggle.addEventListener('click', (e) => {
-    e.stopPropagation()
+  const isOpen = () => mainNav.classList.contains('is-open')
 
-    const isExpanded = navToggle.getAttribute('aria-expanded') === 'true'
+  const setOpen = (shouldOpen, { restoreFocus = false } = {}) => {
+    navToggle.setAttribute('aria-expanded', String(shouldOpen))
+    navToggle.setAttribute('aria-label', shouldOpen ? 'Fermer le sommaire' : 'Ouvrir le sommaire')
+    mainNav.classList.toggle('is-open', shouldOpen)
+    mainNav.toggleAttribute('inert', !shouldOpen)
 
-    navToggle.setAttribute('aria-expanded', String(!isExpanded))
-    mainNav.classList.toggle('is-open')
+    if (restoreFocus) navToggle.focus()
+  }
+
+  setOpen(false)
+
+  navToggle.addEventListener('click', (event) => {
+    event.stopPropagation()
+    setOpen(!isOpen())
   })
 
   mainNav.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', () => {
-      navToggle.setAttribute('aria-expanded', 'false')
-      mainNav.classList.remove('is-open')
+      setOpen(false)
     })
   })
 
-  document.addEventListener('click', (e) => {
-    const isClickInsideMenu = mainNav.contains(e.target)
-    const isClickOnButton = navToggle.contains(e.target)
+  document.addEventListener('click', (event) => {
+    const isClickInsideMenu = mainNav.contains(event.target)
+    const isClickOnButton = navToggle.contains(event.target)
 
-    if (!isClickInsideMenu && !isClickOnButton) {
-      navToggle.setAttribute('aria-expanded', 'false')
-      mainNav.classList.remove('is-open')
+    if (isOpen() && !isClickInsideMenu && !isClickOnButton) {
+      setOpen(false)
+    }
+  })
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && isOpen()) {
+      setOpen(false, { restoreFocus: true })
     }
   })
 }

@@ -1,17 +1,23 @@
 .pain-story {
+    --pain-story-offset: clamp(0.75rem, 4vw, 2rem);
     display: grid;
+    max-width: none;
     gap: 0.85rem;
 }
 
 .pain-story p {
+    justify-self: start;
+    width: min(860px, calc(100% - var(--pain-story-offset)));
     margin: 0;
     padding: 1rem 1.1rem;
-    border-left: 3px solid var(--color-primary);
+    border-left: 3px solid #000000;
     border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
     background: rgba(255, 255, 255, 0.55);
 }
 
-.pain-story p span[aria-hidden="true"] {
-    display: inline-block;
-    margin-right: 0.35rem;
+.pain-story p:nth-of-type(even) {
+    justify-self: end;
+    border-left: 0;
+    border-right: 3px solid #000000;
+    border-radius: var(--radius-sm) 0 0 var(--radius-sm);
 }

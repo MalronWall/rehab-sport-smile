@@ -40,6 +40,12 @@
         grid-template-columns: 1fr;
     }
 
+    .hero-visual {
+        order: -1;
+        width: min(72vw, 380px);
+        justify-self: center;
+    }
+
     .media-hero-large,
     .media-hero-portrait,
     .media-image-large,

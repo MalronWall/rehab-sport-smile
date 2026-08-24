@@ -1,6 +1,6 @@
 .benefits-panel {
     display: grid;
-    grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.9fr);
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 0.65fr);
     gap: 2rem;
     align-items: center;
     padding: 2rem;
@@ -17,13 +17,20 @@
 
 .benefits-image {
     display: block;
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    max-height: 520px;
-    object-fit: contain;
-    object-position: center;
+    width: min(100%, 360px);
+    aspect-ratio: 3 / 4;
+    justify-self: end;
+    object-fit: cover;
+    object-position: center 58%;
     background: var(--color-surface);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-lg);
     box-shadow: var(--shadow-sm);
+}
+
+@media (max-width: 1080px) {
+    .benefits-image {
+        width: min(100%, 420px);
+        justify-self: center;
+    }
 }
