@@ -21,3 +21,14 @@
     border-right: 3px solid #000000;
     border-radius: var(--radius-sm) 0 0 var(--radius-sm);
 }
+
+@media (min-width: 681px) {
+    .pain-story p,
+    .pain-story p:nth-of-type(even) {
+        justify-self: stretch;
+        width: 100%;
+        border-left: 3px solid #000000;
+        border-right: 0;
+        border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    }
+}

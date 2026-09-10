@@ -3,6 +3,57 @@ const smoothScrollTo = initSmoothScroll()
 initScrollTop(smoothScrollTo)
 initCurrentYear()
 
+const initAdaptiveHeroTitle = () => {
+  const title = document.querySelector('.hero h1')
+
+  if (!title) return
+
+  const maxLines = 3
+  const minimumSize = Number.parseFloat(getComputedStyle(document.documentElement).fontSize) * 0.8
+  let resizeFrame
+
+  const getLineCount = () => {
+    const lineHeight = Number.parseFloat(getComputedStyle(title).lineHeight)
+    return Math.round(title.getBoundingClientRect().height / lineHeight)
+  }
+
+  const fitTitle = () => {
+    title.style.removeProperty('font-size')
+
+    const originalSize = Number.parseFloat(getComputedStyle(title).fontSize)
+
+    if (getLineCount() <= maxLines) return
+
+    title.style.fontSize = `${minimumSize}px`
+
+    if (getLineCount() > maxLines) return
+
+    let smallestFittingSize = minimumSize
+    let largestOverflowingSize = originalSize
+
+    while (largestOverflowingSize - smallestFittingSize > 0.1) {
+      const candidateSize = (smallestFittingSize + largestOverflowingSize) / 2
+      title.style.fontSize = `${candidateSize}px`
+
+      if (getLineCount() <= maxLines) smallestFittingSize = candidateSize
+      else largestOverflowingSize = candidateSize
+    }
+
+    title.style.fontSize = `${smallestFittingSize}px`
+  }
+
+  const queueFit = () => {
+    window.cancelAnimationFrame(resizeFrame)
+    resizeFrame = window.requestAnimationFrame(fitTitle)
+  }
+
+  window.addEventListener('resize', queueFit, { passive: true })
+  document.fonts?.ready.then(queueFit)
+  fitTitle()
+}
+
+initAdaptiveHeroTitle()
+
 const initVisualViewportInsets = () => {
   const viewport = window.visualViewport
   const root = document.documentElement

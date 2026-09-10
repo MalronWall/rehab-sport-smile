@@ -46,13 +46,6 @@
         justify-self: center;
     }
 
-    .media-hero-large,
-    .media-hero-portrait,
-    .media-image-large,
-    .media-image-portrait {
-        min-height: 380px;
-    }
-
     .quote-card-center {
         grid-column: auto;
     }
