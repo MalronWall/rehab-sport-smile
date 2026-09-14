@@ -33,19 +33,6 @@
     text-transform: uppercase;
 }
 
-.google-review-source {
-    display: block;
-    margin: 0 0 0.5rem;
-    color: #5e5e5e;
-    font-family: Inter, Arial, sans-serif;
-    font-size: 0.875rem;
-    font-weight: 400;
-    letter-spacing: normal;
-    line-height: 1.25;
-    text-transform: none;
-    white-space: nowrap;
-}
-
 .google-review-copy h3 {
     margin: 0 0 0.55rem;
     font-size: clamp(1.2rem, 2.4vw, 1.65rem);
@@ -139,10 +126,6 @@
     align-items: center;
     justify-content: space-between;
     gap: 1.5rem;
-}
-
-.google-review-compact .google-review-source {
-    margin-bottom: 0.25rem;
 }
 
 @media (max-width: 768px) {
